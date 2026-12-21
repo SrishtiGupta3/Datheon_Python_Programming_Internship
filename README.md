@@ -15,7 +15,7 @@ The game allows the player to guess a hidden word letter by letter. Correctly gu
 - User input
 - ASCII art
 - Basic game logic
-- 
+  
 **Files:**
 - `hangman.py` — Main game logic
 - `drawing.py` — ASCII Hangman drawings
@@ -23,7 +23,7 @@ The game allows the player to guess a hidden word letter by letter. Correctly gu
 
 ## 🛠️ Technology Used
 - **Python**
-- 
+  
 ## 📂 Repository Structure
 
 Datheon-Python-Internship/
@@ -36,5 +36,4 @@ Datheon-Python-Internship/
 ```
 
 ## 👩‍💻 Author
-
 **Srishti Gupta**
