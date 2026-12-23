@@ -16,14 +16,14 @@ This repository documents my journey through **four hands-on internship tasks**,
 
 ### 📊 Progress
 
-**1 / 4 Tasks Completed**
+**2 / 4 Tasks Completed**
 
-`█████░░░░░░░░░░░░░░░ 25%`
+`██████████░░░░░░░░░░ 50%`
 
 | # | Task | Status |
 |:---:|:---|:---:|
 | **01** | 🎮 Hangman Game | ✅ **Completed** |
-| **02** | 🔒 To be updated | ⏳ **Upcoming** |
+| **02** | 📈 Stock Portfolio Performance Tracker | ✅ **Completed** |
 | **03** | 🔒 To be updated | ⏳ **Upcoming** |
 | **04** | 🔒 To be updated | ⏳ **Upcoming** |
 
@@ -116,6 +116,106 @@ Datheon/
 
 ---
 
+## 02 · 📈 Stock Portfolio Performance Tracker
+
+**Status:** ✅ Completed  
+**Type:** Command-Line Application  
+**Language:** 🐍 Python
+
+### 📖 Overview
+
+The second task of the Datheon Python Internship was to develop a **Stock Portfolio Performance Tracker** using Python.
+
+The application allows users to enter their stock holdings, including ticker symbols, quantities, and purchase prices. It then retrieves current stock prices and calculates the performance of individual holdings as well as the overall portfolio.
+
+The project also validates ticker symbols using an external data file and generates a CSV summary of the portfolio.
+
+### ✨ Features
+
+- 📊 **Portfolio Management** — Allows users to enter multiple stock holdings
+- 🔎 **Ticker Validation** — Validates ticker symbols using `info.txt`
+- 🔢 **Quantity Validation** — Ensures that share quantities are valid positive numbers
+- 💰 **Purchase Price Validation** — Validates stock purchase prices
+- 📡 **Current Price Retrieval** — Fetches current stock prices using `yfinance`
+- 💵 **Invested Amount Calculation** — Calculates the total amount invested in each stock
+- 📈 **Current Market Value** — Calculates the current value of each holding
+- 🟢 **Profit/Loss Analysis** — Determines whether each holding is in profit, loss, or break-even
+- 📊 **Profit/Loss Percentage** — Calculates the percentage performance of each holding
+- 📋 **Portfolio Report** — Displays an organized stock-wise portfolio report
+- 💼 **Overall Portfolio Analysis** — Calculates total invested amount, current market value, and overall performance
+- 📄 **CSV Export** — Automatically generates `portfolio_summary.csv`
+- ⚠️ **Input Validation** — Handles invalid ticker, quantity, price, and menu inputs
+
+---
+
+### 🧠 Concepts Applied
+
+This project provided practical experience with:
+
+```text
+🐍 Python Programming
+│
+├── Variables & Data Types
+├── Lists & Dictionaries
+├── Loops
+├── Conditional Statements
+├── Exception Handling
+├── User Input Validation
+├── File Handling
+├── CSV Processing
+├── External Libraries
+├── Data Formatting
+└── Financial Calculations
+```
+
+---
+
+### 🛠️ Library Used
+
+| Library | Purpose |
+|:---|:---|
+| `csv` | Reading ticker information and generating portfolio summary |
+| `yfinance` | Retrieving current stock market prices |
+
+Install the required external library using:
+
+```bash
+pip install yfinance
+```
+
+---
+
+### 📂 Project Structure
+
+```text
+Datheon/
+│
+├── Stock_Portfolio_Tracker/
+│   │
+│   ├── portfolio_tracker.py
+│   │   └── Main portfolio tracker program
+│   │
+│   ├── info.txt
+│   │   └── Valid ticker information
+│   │
+│   └── portfolio_summary.csv
+│       └── Generated portfolio summary
+│
+└── README.md
+```
+
+> ℹ️ `portfolio_summary.csv` is generated automatically when the program is executed.
+
+### 📄 File Description
+
+| File | Description |
+|:---|:---|
+| `portfolio_tracker.py` | 📈 Contains the main portfolio tracking logic |
+| `info.txt` | 🔎 Contains the ticker information used for validation |
+| `portfolio_summary.csv` | 📊 Automatically generated CSV containing portfolio details |
+
+---
+
 ## ⚙️ Getting Started
 
 ### 📋 Prerequisites
@@ -136,40 +236,31 @@ git clone <repository-url>
 
 ### 📁 Navigate to the Project
 
+For the Hangman Game:
+
 ```bash
 cd Datheon/Hangman
 ```
 
-### ▶️ Run the Application
+For the Stock Portfolio Tracker:
+
+```bash
+cd Datheon/Stock_Portfolio_Tracker
+```
+
+### ▶️ Run the Applications
+
+**Hangman:**
 
 ```bash
 python hangman.py
 ```
 
----
+**Stock Portfolio Tracker:**
 
-## 🖥️ Gameplay
-
-A typical game session:
-
-```text
-Enter your name: Srishti
-
-Hello Srishti!
-Welcome to the Hangman Game.
-
-Word: _ _ _ _ _ _
-
-Enter a character: p
-
-Word: p _ _ _ _ _
-
-Enter a character: y
-
-Word: p y _ _ _ _
+```bash
+python portfolio_tracker.py
 ```
-
-As incorrect guesses are made, the Hangman drawing progresses until the player either guesses the word or reaches the maximum number of attempts.
 
 ---
 
@@ -180,6 +271,8 @@ As incorrect guesses are made, the Hangman drawing progresses until the player e
 | 🐍 **Python 3** | Application development |
 | 🔧 **Git** | Version control |
 | 🐙 **GitHub** | Source code management & project documentation |
+| 📊 **CSV** | Data storage and portfolio reporting |
+| 📈 **yfinance** | Current stock price retrieval |
 
 ---
 
@@ -193,6 +286,8 @@ Through the internship tasks, I am working on developing practical skills in:
 - 🧩 Breaking requirements into smaller components
 - 🐞 Debugging and testing
 - 📁 File handling and project organization
+- 📊 Working with structured data
+- 🔌 Using external Python libraries
 - 📝 Writing readable and maintainable code
 - 🔧 Git and GitHub
 - 📚 Technical documentation
@@ -228,13 +323,13 @@ The repository will gradually grow as the remaining tasks are completed:
 ```text
 Datheon/
 │
-├── 🎮 Hangman/          ✅ Completed
+├── 🎮 Hangman/                       ✅ Completed
 │
-├── 📁 Task-2/           ⏳ Upcoming
+├── 📈 Stock_Portfolio_Tracker/      ✅ Completed
 │
-├── 📁 Task-3/           ⏳ Upcoming
+├── 📁 Task-3/                        ⏳ Upcoming
 │
-├── 📁 Task-4/           ⏳ Upcoming
+├── 📁 Task-4/                        ⏳ Upcoming
 │
 └── 📄 README.md
 ```
