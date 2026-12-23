@@ -1,0 +1,4 @@
+Ticker_Name,Quantity,Purchase_Price,Current_Price,Profit/Loss,Profit/Loss Percent,Invested_Amount,Current_Value
+AAPL,5,124.5,341.54,Profit,174.3293172690763,622.5,1707.7
+MSFT,6,130.7,458.91,Profit,251.1170619739863,784.1999999999999,2753.46
+AMZN,7,147.9,272.83,Profit,84.46923597025017,1035.3,1909.81
