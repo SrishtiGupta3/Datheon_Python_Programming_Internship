@@ -1,6 +1,7 @@
-#  Datheon Python Internship
-> A collection of Python projects and practical assignments completed as part of my **Python Internship at Datheon**.
-This repository documents my journey through **four hands-on internship tasks**, focusing on Python programming, problem-solving, application development, and writing structured and maintainable code.
+# Datheon Python Internship
+
+> A collection of Python projects and practical assignments completed as part of my **Python Internship at Datheon**.  
+> This repository documents my journey through **four hands-on internship tasks**, focusing on Python programming, problem-solving, application development, automation, and writing structured and maintainable code.
 
 ---
 
@@ -16,18 +17,18 @@ This repository documents my journey through **four hands-on internship tasks**,
 
 ### 📊 Progress
 
-**2 / 4 Tasks Completed**
+**3 / 4 Tasks Completed**
 
-`██████████░░░░░░░░░░ 50%`
+`███████████████░░░░░ 75%`
 
 | # | Task | Status |
 |:---:|:---|:---:|
 | **01** | 🎮 Hangman Game | ✅ **Completed** |
 | **02** | 📈 Stock Portfolio Performance Tracker | ✅ **Completed** |
-| **03** | 🔒 To be updated | ⏳ **Upcoming** |
+| **03** | 📁 Automatic File Organizer | ✅ **Completed** |
 | **04** | 🔒 To be updated | ⏳ **Upcoming** |
 
-> 💡 This README will be updated as the remaining internship tasks are completed.
+> 💡 This README will be updated as the remaining internship task is completed.
 
 ---
 
@@ -60,11 +61,7 @@ The project uses a separate word bank and a dedicated module for the ASCII-art d
 - 💀 **Loss Detection** — Ends the game when the maximum attempts are reached
 - 💻 **Terminal-Based Gameplay** — Runs directly from the command line
 
----
-
 ### 🧠 Concepts Applied
-
-This project provided practical experience with:
 
 ```text
 🐍 Python Fundamentals
@@ -80,8 +77,6 @@ This project provided practical experience with:
 ├── ASCII Art
 └── Game Logic & Problem Solving
 ```
-
----
 
 ### 📂 Project Structure
 
@@ -146,11 +141,7 @@ The project also validates ticker symbols using an external data file and genera
 - 📄 **CSV Export** — Automatically generates `portfolio_summary.csv`
 - ⚠️ **Input Validation** — Handles invalid ticker, quantity, price, and menu inputs
 
----
-
 ### 🧠 Concepts Applied
-
-This project provided practical experience with:
 
 ```text
 🐍 Python Programming
@@ -168,8 +159,6 @@ This project provided practical experience with:
 └── Financial Calculations
 ```
 
----
-
 ### 🛠️ Library Used
 
 | Library | Purpose |
@@ -182,8 +171,6 @@ Install the required external library using:
 ```bash
 pip install yfinance
 ```
-
----
 
 ### 📂 Project Structure
 
@@ -216,9 +203,120 @@ Datheon/
 
 ---
 
-## ⚙️ Getting Started
+## 03 · 📁 Automatic File Organizer
 
-### 📋 Prerequisites
+**Status:** ✅ Completed  
+**Type:** Desktop File Automation Utility  
+**Language:** 🐍 Python
+
+### 📖 Overview
+
+The third task of the Datheon Python Internship was to build an **Automatic File Organizer** that helps organize cluttered directories by automatically sorting files into category-based folders according to their file extensions.
+
+The utility takes a directory path from the user, scans the files inside it, identifies their extensions, dynamically creates appropriate category folders, and safely moves the files into their corresponding locations.
+
+The program also handles duplicate filenames, unsupported file types, permission issues, and other unexpected errors while providing a formatted execution summary.
+
+### ✨ Features
+
+- 📂 **User-Provided Directory** — Accepts a directory path from the user
+- ✅ **Path Validation** — Verifies that the provided path exists and is a directory
+- 🔍 **File Scanning** — Uses `os.scandir()` to inspect directory contents
+- 🏷️ **Extension Detection** — Identifies file extensions using `os.path.splitext()`
+- 🗂️ **Automatic Categorization** — Maps file extensions to appropriate folders
+- 📁 **Dynamic Folder Creation** — Creates category folders when required
+- 🔄 **Duplicate Handling** — Renames conflicting files using `_1`, `_2`, etc.
+- 🚚 **Safe File Movement** — Uses `shutil.move()` to relocate files
+- ⚠️ **Exception Handling** — Handles permission, file, and unexpected errors
+- ⏭️ **Unsupported File Handling** — Skips files whose extensions are not mapped
+- 📊 **Execution Summary** — Displays scanned, relocated, skipped, and error counts
+- 🔤 **Case-Insensitive Extensions** — Handles extensions such as `.JPG` and `.jpg`
+
+### 🗂️ Supported Categories
+
+| Category | Example Extensions |
+|:---|:---|
+| 💻 **Code** | `.py`, `.c`, `.java`, `.cpp`, `.js` |
+| 🎵 **Audio** | `.mp3`, `.wav`, `.aac` |
+| 📄 **Documents** | `.pdf`, `.docx`, `.txt` |
+| 🖼️ **Images** | `.jpg`, `.jpeg`, `.png`, `.gif` |
+| 🎬 **Videos** | `.mp4`, `.mkv`, `.avi` |
+| 📦 **Archives** | `.zip`, `.rar`, `.7z` |
+
+### 🧠 Concepts Applied
+
+```text
+🐍 Python Programming
+│
+├── os Module
+├── shutil Module
+├── File & Directory Handling
+├── os.scandir()
+├── os.path.splitext()
+├── os.path.join()
+├── Dictionaries
+├── Loops
+├── Conditional Statements
+├── Exception Handling
+├── Path Validation
+├── File Collision Handling
+└── Automation & Problem Solving
+```
+
+### 📂 Project Structure
+
+```text
+Datheon/
+│
+├── Automatic_File_Organizer/
+│   │
+│   └── organizer.py
+│       └── Main file organization utility
+│
+└── README.md
+```
+
+### 📄 File Description
+
+| File | Description |
+|:---|:---|
+| `organizer.py` | 📁 Contains the complete automatic file organization logic |
+
+### ▶️ Example Workflow
+
+```text
+User enters directory path
+          ↓
+Validate directory
+          ↓
+Scan files using os.scandir()
+          ↓
+Identify file extension
+          ↓
+Find corresponding category
+          ↓
+Create category folder if required
+          ↓
+Check for filename collision
+          ↓
+Move file safely
+          ↓
+Display execution summary
+```
+
+---
+
+## 04 · 🔒 Upcoming Task
+
+**Status:** ⏳ Upcoming
+
+The fourth internship task will be added to this repository along with its implementation, documentation, features, and concepts learned.
+
+---
+
+# ⚙️ Getting Started
+
+## 📋 Prerequisites
 
 Make sure **Python 3.x** is installed on your system.
 
@@ -228,13 +326,13 @@ Check your Python installation:
 python --version
 ```
 
-### 📥 Clone the Repository
+## 📥 Clone the Repository
 
 ```bash
 git clone <repository-url>
 ```
 
-### 📁 Navigate to the Project
+## 📁 Navigate to the Projects
 
 For the Hangman Game:
 
@@ -248,7 +346,13 @@ For the Stock Portfolio Tracker:
 cd Datheon/Stock_Portfolio_Tracker
 ```
 
-### ▶️ Run the Applications
+For the Automatic File Organizer:
+
+```bash
+cd Datheon/Automatic_File_Organizer
+```
+
+## ▶️ Run the Applications
 
 **Hangman:**
 
@@ -262,6 +366,12 @@ python hangman.py
 python portfolio_tracker.py
 ```
 
+**Automatic File Organizer:**
+
+```bash
+python organizer.py
+```
+
 ---
 
 # 🛠️ Technology Stack
@@ -273,6 +383,7 @@ python portfolio_tracker.py
 | 🐙 **GitHub** | Source code management & project documentation |
 | 📊 **CSV** | Data storage and portfolio reporting |
 | 📈 **yfinance** | Current stock price retrieval |
+| 📁 **os / shutil** | File and directory automation |
 
 ---
 
@@ -283,9 +394,10 @@ Through the internship tasks, I am working on developing practical skills in:
 - 🐍 Python programming
 - 🧠 Problem-solving and logical thinking
 - 🏗️ Application development
+- 🤖 Automation
 - 🧩 Breaking requirements into smaller components
 - 🐞 Debugging and testing
-- 📁 File handling and project organization
+- 📁 File and directory handling
 - 📊 Working with structured data
 - 🔌 Using external Python libraries
 - 📝 Writing readable and maintainable code
@@ -318,7 +430,7 @@ This approach helps me focus not only on completing the task, but also on unders
 
 # 🗺️ Internship Roadmap
 
-The repository will gradually grow as the remaining tasks are completed:
+The repository will gradually grow as the remaining task is completed:
 
 ```text
 Datheon/
@@ -327,14 +439,14 @@ Datheon/
 │
 ├── 📈 Stock_Portfolio_Tracker/      ✅ Completed
 │
-├── 📁 Task-3/                        ⏳ Upcoming
+├── 📁 Automatic_File_Organizer/     ✅ Completed
 │
 ├── 📁 Task-4/                        ⏳ Upcoming
 │
 └── 📄 README.md
 ```
 
-> 🚧 The remaining task names and documentation will be added as the internship progresses.
+> 🚧 The fourth task will be documented here once the internship progresses.
 
 ---
 
